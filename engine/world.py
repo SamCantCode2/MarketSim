@@ -197,7 +197,7 @@ def supply_shock(world: MarketplaceWorld) -> None:
 
 def total_system_cash(world: MarketplaceWorld) -> float:
     """restocking pays outside suppliers, so check invariant on closed loops
-    # or track external_inflows / external_outflows explicitly."""
+    can also track external_inflows / external_outflows explicitly."""
     return sum(a.cash for a in world.agents.values()) + world.treasury
 
 
